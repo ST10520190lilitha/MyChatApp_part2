@@ -1,0 +1,81 @@
+MyChatApp Part 2
+Project Description
+
+MyChatApp Part 2 is a Java console-based chat application developed using Java and NetBeans IDE. The application allows users to register an account, validate their personal information, and login using stored details. The purpose of the project is to demonstrate important programming concepts such as classes and objects, methods, loops, conditional statements, user input, and validation techniques. The application also includes basic error handling to prevent the program from crashing when invalid information is entered.
+
+Features
+
+The application includes a user registration and login system. During registration, users are required to enter their name, surname, username, password, and South African phone number. The system validates the information entered before allowing the user to continue. After successful registration, the user is able to login using their username and password. The program then checks whether the entered details match the stored user information and displays an appropriate login message.
+
+Username Rules
+
+The username entered by the user must follow specific validation rules. The username must contain an underscore _ and must not exceed five characters in length. If the username does not meet these requirements, the system displays an error message and prompts the user to enter a valid username before continuing with the registration process.
+
+Example:
+
+ab_cd
+Password Rules
+
+The password entered by the user must meet complexity requirements to improve security. The password must contain at least eight characters, one uppercase letter, one number, and one special character. If the password does not meet these conditions, the system informs the user and requests another password until a valid one is entered.
+
+Example:
+
+Chat@123
+Phone Number Rules
+
+The application validates South African phone numbers during registration. The phone number must begin with the international South African code +27. If the number entered does not start with +27, the user is prompted to re-enter a valid phone number.
+
+Example:
+
++27831234567
+User Login
+
+After a successful registration, the user can login using the registered username and password. The application compares the login details entered by the user with the stored information. If the details are correct, a welcome message is displayed. If the login information is incorrect, the system displays an error message indicating that the login attempt was unsuccessful.
+
+Technologies Used
+
+This project was developed using Java as the programming language and NetBeans as the integrated development environment (IDE). Maven was used for project management and building the application.
+
+Project Structure
+
+The project contains a simple structure with Java source files and configuration files. The Main.java file contains the main method and controls the execution of the program, while the Login.java file contains the methods responsible for validation, registration, and login functionality.
+
+MyChatApp_part2
+│
+├── src/main/java/com/mycompany/mychatapp_part2
+│   ├── Main.java
+│   └── Login.java
+│
+├── pom.xml
+└── README.md
+How to Run the Project
+
+To run the project, open NetBeans IDE and select File → Open Project. Locate the MyChatApp_part2 folder and open it. Once the project has loaded successfully, click on Run Project or press F6 on the keyboard. The program will compile and run in the NetBeans output window, allowing the user to interact with the registration and login system.
+
+Example Output
+
+The following example demonstrates how the program runs when valid information is entered during registration and login.
+
+=== USER REGISTRATION ===
+
+Enter a name: Lilitha
+Enter a surname: Jubati
+Enter a username: li_1
+Enter password: Chat@123
+Enter Your South African phone number (+27...): +27831234567
+
+User has been registered successfully.
+
+=== USER LOGIN ===
+
+Enter a username: li_1
+Enter password: Chat@123
+
+Welcome Lilitha Jubati, it is great to see you again.
+Learning Outcomes
+
+This project helped develop an understanding of important programming concepts in Java. These concepts include creating classes and objects, using methods, validating user input, implementing loops and conditional statements, handling strings, and preventing runtime errors such as NullPointerException. The project also improved problem-solving skills and understanding of user interaction within console-based applications.
+
+Author
+
+This project was created by Lilitha Jubati as part of a student programming assignment for MyChatApp Part 2.
